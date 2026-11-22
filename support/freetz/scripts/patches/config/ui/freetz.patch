@@ -1,29 +1,20 @@
 --- config/ui/freetz.in
-+++ config/ui/freetz.in	2026-02-11 15:43:19.978081218 +0100
-@@ -179,9 +179,15 @@
++++ config/ui/freetz.in06:01:42.052126548 +0100
+@@ -190,6 +190,9 @@
  
- 		config FREETZ_TAGGING_NG
- 			bool "Freetz-NG"
+ 		config FREETZ_TAGGING_MODDED
+ 			bool "Modded"
 + 			
 +		config FREETZ_TAGGING_PIMPED_YELLOW
 +			bool "Pimped Yellow"
- 			
--		config FREETZ_TAGGING_PIMPED
-+ 		config FREETZ_TAGGING_PIMPED
+ 
+ 		config FREETZ_TAGGING_PIMPED
  			bool "Pimped"
-+			
-+		config FREETZ_TAGGING_PRISRAK
-+			bool "Prisrak"
- 
- 	endchoice # "AVM tagging" #
- 
-@@ -195,7 +201,9 @@
- 		depends on !FREETZ_TAGGING_NONE
- 		default "cuma"          if FREETZ_TAGGING_CUMA
+@@ -208,6 +211,7 @@
  		default "freetz-ng"     if FREETZ_TAGGING_NG
+ 		default "custom"        if FREETZ_TAGGING_CUSTOM
+ 		default "modded"        if FREETZ_TAGGING_MODDED
 +		default "pimped-yellow" if FREETZ_TAGGING_PIMPED_YELLOW
  		default "pimped"        if FREETZ_TAGGING_PIMPED
-+		default "prisrak"       if FREETZ_TAGGING_PRISRAK
  
  	config FREETZ_WEBIF_LINK
- 		bool "AVM menu link"
