@@ -9,7 +9,7 @@ I_MATIK_PATH=$(cd `dirname $0` && pwd)
 git pull 2>/dev/null
 source $I_MATIK_PATH/support/i-matik/config/i-matik
 source $INSTAL_CHECK
-VERSIONS_NR="0.95.6(f38.0)(i09.3)"
+VERSIONS_NR="0.95.7(f38.0)(i09.3)"
 ln -s $CREATE_BOXES $I_MATIK_PATH/my-boxes_please_edit_me 2>/dev/null
 source $I_MATIK_PATH/support/freetz/scripts/friends 2>/dev/null
 
@@ -316,6 +316,17 @@ source $NO_INMEMORY_NO_OSCAM
 elif [[ $1 == '1200AX.multi' ]]; then
 printf ${RED}"No supported\n"
 elif [[ $1 == '1200AX' ]] && [[ $2 == '-push' ]]; then
+source $SSL11_PUSH
+
+elif [[ $1 == '1200AXv2.11' ]]; then
+printf ${RED}"No support, please use 30 for this\n"
+elif [[ $1 == '1200AXv2.30' ]]; then
+source $NO_INMEMORY_NO_OSCAM
+elif [[ $1 == '1200AXv2.35' ]]; then
+source $NO_INMEMORY_NO_OSCAM
+elif [[ $1 == '1200AXv2.multi' ]]; then
+printf ${RED}"No supported\n"
+elif [[ $1 == '1200AXv2' ]] && [[ $2 == '-push' ]]; then
 source $SSL11_PUSH
 
 elif [[ $1 == '1240AX.11' ]]; then
