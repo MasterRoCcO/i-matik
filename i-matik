@@ -9,7 +9,7 @@ I_MATIK_PATH=$(cd `dirname $0` && pwd)
 git pull 2>/dev/null
 source $I_MATIK_PATH/support/i-matik/config/i-matik
 source $INSTAL_CHECK
-VERSIONS_NR="0.95.7(f38.0)(i09.3)"
+VERSIONS_NR="0.95.8(f38.0)(i09.3)"
 ln -s $CREATE_BOXES $I_MATIK_PATH/my-boxes_please_edit_me 2>/dev/null
 source $I_MATIK_PATH/support/freetz/scripts/friends 2>/dev/null
 
@@ -134,6 +134,17 @@ source $NO_INMEMORY
 elif [[ $1 == '5590.multi' ]]; then
 source $SSL11
 elif [[ $1 == '5590' ]] && [[ $2 == '-push' ]]; then
+source $SSL30_PUSH
+
+elif [[ $1 == '5630.11' ]]; then
+printf ${RED}"No support, please use 35 for this\n"
+elif [[ $1 == '5630.30' ]]; then
+printf ${RED}"No support, please use 35 for this\n"
+elif [[ $1 == '5630.35' ]]; then
+source $NO_INMEMORY
+elif [[ $1 == '5630.multi' ]]; then
+source $SSL30
+elif [[ $1 == '5630' ]] && [[ $2 == '-push' ]]; then
 source $SSL30_PUSH
 
 elif [[ $1 == '5690.11' ]]; then
