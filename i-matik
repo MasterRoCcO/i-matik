@@ -9,7 +9,7 @@ I_MATIK_PATH=$(cd `dirname $0` && pwd)
 git pull 2>/dev/null
 source $I_MATIK_PATH/support/i-matik/config/i-matik
 source $INSTAL_CHECK
-VERSIONS_NR="0.95.9(f38.0)(i09.3)"
+VERSIONS_NR="0.96.0(f38.0)(i09.3)"
 ln -s $CREATE_BOXES $I_MATIK_PATH/my-boxes_please_edit_me 2>/dev/null
 source $I_MATIK_PATH/support/freetz/scripts/friends 2>/dev/null
 
@@ -222,6 +222,28 @@ source $NO_INMEMORY
 elif [[ $1 == '7620.multi' ]]; then
 source $SSL30
 elif [[ $1 == '7620' ]] && [[ $2 == '-push' ]]; then
+source $SSL30_PUSH
+
+elif [[ $1 == '7630.11' ]]; then
+printf ${RED}"No support, please use 30 for this\n"
+elif [[ $1 == '7630.30' ]]; then
+source $NO_INMEMORY
+elif [[ $1 == '7630.35' ]]; then
+source $NO_INMEMORY
+elif [[ $1 == '7630.multi' ]]; then
+source $SSL30
+elif [[ $1 == '7630' ]] && [[ $2 == '-push' ]]; then
+source $SSL30_PUSH
+
+elif [[ $1 == '7632.11' ]]; then
+printf ${RED}"No support, please use 30 for this\n"
+elif [[ $1 == '7632.30' ]]; then
+source $NO_INMEMORY
+elif [[ $1 == '7632.35' ]]; then
+source $NO_INMEMORY
+elif [[ $1 == '7632.multi' ]]; then
+source $SSL30
+elif [[ $1 == '7632' ]] && [[ $2 == '-push' ]]; then
 source $SSL30_PUSH
 
 elif [[ $1 == '7682.11' ]]; then
