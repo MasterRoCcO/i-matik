@@ -1,23 +1,5 @@
 --- config/ui/patches.in
 +++ config/ui/patches.in	2026-12-06 14:04:18.634243032 +0100
-@@ -1112,7 +1112,7 @@
- 
- config FREETZ_REMOVE_WLAN
- 	bool "Remove WLAN"
--	depends on FREETZ_AVM_HAS_WLAN && (FREETZ_AVM_VERSION_06_9X_MAX || FREETZ_TYPE_3390_3490) && FREETZ_SHOW_EXPERT
-+	depends on FREETZ_AVM_HAS_WLAN && FREETZ_SHOW_EXPERT
- 	default n
- 	help
- 		Radically remove a lot of wlan-related files. This patch saves about
-@@ -1170,7 +1170,7 @@
- 
- config FREETZ_ENABLE_VLAN
- 	bool "Enable VLAN"
--	depends on FREETZ_TYPE_CABLE || FREETZ_TYPE_CELL
-+	depends on FREETZ_TYPE_CABLE || FREETZ_TYPE_FIBER || FREETZ_TYPE_CELL
- 	depends on FREETZ_AVM_VERSION_07_2X_MIN
- 	default n
- 	help
 @@ -1324,6 +1324,41 @@
  		 812-show_update_config.sh
  		 821-show_network_repeater.sh
