@@ -1,6 +1,6 @@
 --- config/ui/freetz.in
-+++ config/ui/freetz.in06:01:42.052126548 +0100
-@@ -190,6 +190,9 @@
++++ config/ui/freetz.in	2026-12-11 20:04:38.458351583 +0100
+@@ -196,6 +196,9 @@
  
  		config FREETZ_TAGGING_MODDED
  			bool "Modded"
@@ -10,7 +10,7 @@
  
  		config FREETZ_TAGGING_PIMPED
  			bool "Pimped"
-@@ -208,6 +211,7 @@
+@@ -214,6 +217,7 @@
  		default "freetz-ng"     if FREETZ_TAGGING_NG
  		default "custom"        if FREETZ_TAGGING_CUSTOM
  		default "modded"        if FREETZ_TAGGING_MODDED
