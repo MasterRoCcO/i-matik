@@ -18,4 +18,25 @@
 +     https://github.com/MasterRoCcO/i-matik
 +          Version xxx
  EOX
- 
+
+--- make/pkgs/fastfetch/patches/500-fritzos_freetzng_packages_logo.patch
++++ make/pkgs/fastfetch/patches/500-fritzos_freetzng_packages_logo.patch
+@@ -160,7 +160,7 @@
+  };
+ --- src/logo/ascii/f.inc
+ +++ src/logo/ascii/f.inc
+-@@ -283,6 +283,21 @@
++@@ -283,6 +283,22 @@
+          .colorTitle = FF_COLOR_FG_DEFAULT,
+      },
+      #endif
+@@ -176,7 +176,8 @@
+ +            "$1  ██╔██╗ ██║██║  ███╗\n"
+ +            "$1  ██║╚██╗██║██║   ██║\n"
+ +            "$1  ██║ ╚████║╚██████╔╝\n"
+-+            "$1  ╚═╝  ╚═══╝ ╚═════╝",
+++            "$1  ╚═╝  ╚═══╝ ╚═════╝\n"
+++            "$1       by i-matik",
+ +        .colors = { FF_COLOR_FG_DEFAULT },
+ +    },
+      // LAST

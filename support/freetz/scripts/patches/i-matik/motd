@@ -3,3 +3,5 @@
 rm -f $FREETZ_SSL_HOME_PATH/make/pkgs/mod/files/root/etc/default.mod/motd 2>/dev/null
 mv $FREETZ_SSL_HOME_PATH/make/pkgs/mod/files/root/etc/default.mod/motd.orig $FREETZ_SSL_HOME_PATH/make/pkgs/mod/files/root/etc/default.mod/motd 2>/dev/null
 
+rm -f $FREETZ_SSL_HOME_PATH/make/pkgs/fastfetch/patches/500-fritzos_freetzng_packages_logo.patch 2>/dev/null
+mv $FREETZ_SSL_HOME_PATH/make/pkgs/fastfetch/patches/500-fritzos_freetzng_packages_logo.patch.orig $FREETZ_SSL_HOME_PATH/make/pkgs/fastfetch/patches/500-fritzos_freetzng_packages_logo.patch 2>/dev/null
